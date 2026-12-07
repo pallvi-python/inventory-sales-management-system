@@ -40,5 +40,8 @@ This project helps manage product inventory, monitor stock level, record sales t
 - The .env excluded from Git using .gitignore.
 - Sensitive credential are not included in the repository.
 
+## Author
+Pallvi
+
 
 
